@@ -100,5 +100,10 @@
 >- Commitment， 承诺
 >- Respect， 尊重他人
 
+---
 ## 整个流程
-![](https://www.neonrain.com/wp-content/uploads/2017/02/scrum_process_afa_5000.jpg)
+
+[Scrum架构一览图](https://www.neonrain.com/wp-content/uploads/2017/02/scrum_process_afa_5000.jpg)(图片贴不上来，只能贴链接了)
+
+![Scrum整体架构一览](https://www.neonrain.com/wp-content/uploads/2017/02/scrum_process_afa_5000.jpg)
+
