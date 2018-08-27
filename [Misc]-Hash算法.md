@@ -1,6 +1,6 @@
 ## refer
 - https://yeasy.gitbooks.io/blockchain_guide/content/crypto/hash.html
-
+- http://www.cnblogs.com/leoo2sk/archive/2010/10/01/hash-and-encrypt.html
 
 ## Hash算法
 用途：
