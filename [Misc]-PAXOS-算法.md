@@ -24,4 +24,5 @@
 - 如果某个Acceptor收到针对编号为N的accept请求，只要改Acceptor没有对编号大于N的prepare请求做个响应，就会接受该proposal
 
 ### Learner学习被选定的 proposal
+
 ![](https://upload-images.jianshu.io/upload_images/1752522-0fab48ed2bdf358a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
