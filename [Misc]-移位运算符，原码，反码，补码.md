@@ -8,4 +8,48 @@
 
 >> 跟 >>>的区别是：
 - 正整数的化，他们没有区别，都是相当于除法
-- 负数的化，>>得到的是一个负数，而>>>得到的有可能是正数，因为它是高位不灵的
+- 负数的化，>>得到的是一个负数，而>>>得到的有可能是正数，因为它是高位是补零的
+
+```java
+        System.out.println("10: "+Integer.toBinaryString(10));
+        System.out.println("10>>2: "+(10>>2)); // 除于 2的2次方
+        System.out.println("10>>>2: "+(10>>>2));
+        System.out.println(Integer.toBinaryString(10>>2));
+        System.out.println(Integer.toBinaryString(10>>>2));
+
+        System.out.println();
+        System.out.println("-15: "+Integer.toBinaryString(-15));
+        System.out.println("-15>>2: "+(-15>>2));
+        System.out.println("-15>>>2: "+( -15 >>> 1) ); // 高位会补零，得到的可能会是一个正数
+        System.out.println(Integer.toBinaryString(-15>>2));
+        System.out.println(Integer.toBinaryString(-15>>>1));
+
+        System.out.println();
+        System.out.println(Integer.toBinaryString(4));
+        System.out.println("4<<2: "+(4<<2)); // 乘以2的2次方
+        System.out.println("-4<<2: "+(-4<<2));
+        System.out.println(Integer.toBinaryString(4<<2));
+        System.out.println(Integer.toBinaryString(-4<<2));
+```
+
+
+输出：
+```
+10: 1010
+10>>2: 2
+10>>>2: 2
+10
+10
+
+-15:11111111111111111111111111110001
+-15>>2: -4
+-15>>>2: 2147483640
+11111111111111111111111111110001
+1111111111111111111111111111000
+
+100
+4<<2: 16
+-4<<2: -16
+10000
+11111111111111111111111111110000
+```
