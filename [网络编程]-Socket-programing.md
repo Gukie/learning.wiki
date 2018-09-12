@@ -42,3 +42,22 @@ IP                    这一层，是网络层
 
 无链接： 每一次请求都是重新建立连接，都是一个新的连接； 为了解决这个问题，就有了keep-alive
 无状态： 服务器不会记住客户端请求的信息，后一次的请求，服务器里没有前一次请求的客户端信息； 这就造就了 cookie跟session
+
+### cookie vs session
+refer
+>- https://juejin.im/entry/5766c29d6be3ff006a31b84e
+
+- cookie 存在于客户端，只能支持AscII码等简单等字符串，复杂的不能支持；session可以支持复杂的，比如Java bean
+- cookie容易被其他程序窥探到，不安全；私密信息需要加密，而session则不会
+- cookie有效期可以很长，而session则是浏览器关闭后，会存储于服务器端，当没有过期的时候，可以重新带上sessionId，这样又可以访问了
+- cookie可以支持跨域，而session不行
+- 由于session是基于cookie的，当浏览器不支持cookie的时候，可以通过url重写或者增加隐藏的表单字段的形式 支持session
+>- 所谓URL重写就是在URL后面加上sessionId的字段，将sessionId附上
+
+与 Cookie 相对的一个解决方案是 Session，它是通过服务器来保持状态的。
+
+当客户端访问服务器时，服务器根据需求设置 Session，将会话信息保存在服务器上，同时将标示 Session 的 SessionId 传递给客户端浏览器，浏览器将这个 SessionId 保存在内存中，我们称之为无过期时间的 Cookie。浏览器关闭后，这个 Cookie 就会被清掉，它不会存在于用户的 Cookie 临时文件。
+
+以后浏览器每次请求都会额外加上这个参数值，服务器会根据这个 SessionId，就能取得客户端的数据信息。
+
+如果客户端浏览器意外关闭，服务器保存的 Session 数据不是立即释放，此时数据还会存在，只要我们知道那个 SessionId，就可以继续通过请求获得此 Session 的信息，因为此时后台的 Session 还存在，当然我们可以设置一个 Session 超时时间，一旦超过规定时间没有客户端请求时，服务器就会清除对应 SessionId 的 Session 信息
