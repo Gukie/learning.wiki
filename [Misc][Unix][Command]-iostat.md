@@ -1,6 +1,7 @@
 ## refer
 - https://en.wikipedia.org/wiki/Load_(computing)
 - http://www.blogjava.net/sliverfancy/archive/2013/04/17/397947.html
+- https://blog.csdn.net/igouwa/article/details/7194259(查看CPU和数)
 
 
 在命令行中输入一下命令
@@ -29,3 +30,10 @@ This means that this system (CPU, disk, memory, etc.) could have handled all of 
 ### 如何判断系统是否已经Over Load？
 对一般的系统来说，根据cpu数量去判断。如果平均负载始终在1.2一下，而你有2颗cup的机器。
 **那么基本不会出现cpu不够用的情况。也就是Load平均要小于Cpu的数量**
+
+
+## 查看CPU和数
+```
+sysctl -machdep.cpu
+sysctl -machdep.cpu.core_count
+```
