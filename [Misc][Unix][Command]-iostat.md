@@ -1,5 +1,6 @@
 ## refer
 - https://en.wikipedia.org/wiki/Load_(computing)
+- http://www.blogjava.net/sliverfancy/archive/2013/04/17/397947.html
 
 
 在命令行中输入一下命令
@@ -23,3 +24,8 @@ For example, one can interpret a load average of "1.73 0.60 7.98" on a single-CP
 - during the last 15 minutes, the system was overloaded 698% on average (7.98 runnable processes, so that 6.98 processes had to wait for a turn for a single CPU system on average).
 
 This means that this system (CPU, disk, memory, etc.) could have handled all of the work scheduled for the last minute if it were 1.73 times as fast.
+
+
+### 如何判断系统是否已经Over Load？
+对一般的系统来说，根据cpu数量去判断。如果平均负载始终在1.2一下，而你有2颗cup的机器。
+**那么基本不会出现cpu不够用的情况。也就是Load平均要小于Cpu的数量**
