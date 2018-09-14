@@ -1,5 +1,6 @@
 ### refer
 - http://www.infoq.com/cn/news/2015/12/linux-performance(性能分析的一些命令，有一些在mac中么有)
+- https://tekkie.flashbit.net/mac-os/free-m-alternative-for-mac-os-x (mac的free命令的使用)
 
 OOM发生时，可以通过以下步骤进行分析
 
