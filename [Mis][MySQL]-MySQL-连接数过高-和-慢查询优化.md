@@ -1,8 +1,13 @@
 ## refer
 - https://help.aliyun.com/document_detail/52158.html?spm=a2c4g.11186623.6.728.33eb2429Tg81Ff
+- https://help.aliyun.com/document_detail/51307.html?spm=a2c4g.11186623.6.722.40f93a80Vt8Fd8(一个MySQL物理存储几条数据)
 - https://xu3352.github.io/mysql/2017/07/08/msyql-show-full-processlist
 - https://blog.csdn.net/juan083/article/details/54889893
 - 《高性能MySQL》 P84-P108
+
+
+### 一个MySQL物理表，建议存储几条数据
+建议500万条左右的时候，就要考虑分库分表了
 
 ## 连接数过高
 当“连接数过高”发生，或者CPU过高时，一般都是由于某些线程长时间被占用导致后面的连接必须等待
