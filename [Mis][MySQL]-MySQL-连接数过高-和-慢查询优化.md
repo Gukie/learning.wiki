@@ -27,16 +27,18 @@
 
 ---
 ### some note
-- 开始使用show profile的时候，如果没有打开 profiling(默认是关闭的)，需要设置
+show processList 只能查看到正在执行SQL的线程一些状态，当SQL执行完了之后，它就看不到啥了
+
+- **开始使用show profile的时候，如果没有打开 profiling(默认是关闭的)，需要设置**
 ```SQL
 set profiling =1;
 ```
-- show profiles 默认只显示15条，如果需要显示更多的数据，需要设置 profiling_history_size，该参数最大支持100
+- **show profiles 默认只显示15条，如果需要显示更多的数据，需要设置 profiling_history_size，该参数最大支持100**
 ```SQL
 set profiling_history_size = 100;
 ```
 
-- 整体的一个SQL
+- **整体的SQL**
 ```SQL
 set profiling_history_size = 100;
 
@@ -47,14 +49,14 @@ SELECT DISTINCT(S1.store_id) FROM `sale_sample` S1 WHERE S1.`order_source` in (1
 show profiles;
 ```
 
-- show profiles的结果：
+- **show profiles的结果**：
 
 |Query_ID |Duration |Query|
 | ------------- |:-------------:| -----:|
 |422		|2.7440735 |SELECT DISTINCT(S1.store_id) FROM `sale_sample` S1 WHERE S1.`order_source` in (1,2)  and not EXISTS  (   SELECT  S2.`store_id`  FROM `sale_sample` S2 WHERE S2.`order_source` in (3) and S1.`store_id` = S2.`store_id` );|
 
 
-- 执行 show profile 可以看到具体的细节
+- **执行 show profile 可以看到具体的细节**
 ```SQL
 show profile ALL FOR QUERY 422;
 
