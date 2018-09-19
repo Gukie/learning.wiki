@@ -23,3 +23,38 @@
 - 使用 show processList，来检查是否有线程处于异常状态
 - 使用 show status，查看临时文件，句柄计数器(handler-counter)等的详细信息
 - 使用 Explain，分析SQL的执行情况
+
+
+### some note
+- 开始使用show profile的时候，如果没有打开 profiling(默认是关闭的)，需要设置
+```
+set profiling =1;
+```
+- show profiles 默认只显示15条，如果需要显示更多的数据，需要设置 profiling_history_size，该参数最大支持100
+```
+set profiling_history_size = 100;
+```
+
+整体的一个SQL
+```SQL
+set profiling_history_size = 100;
+
+SELECT DISTINCT(S1.store_id) FROM `sale_sample` S1 WHERE S1.`order_source` in (1,2)  and not EXISTS  (
+        SELECT  S2.`store_id`  FROM `sale_sample` S2 WHERE S2.`order_source` in (3) and S1.`store_id` = S2.`store_id` 
+);
+
+show profiles;
+```
+
+show profiles的结果：
+
+|Query_ID |Duration |Query|
+| ------------- |:-------------:| -----:|
+|422		|2.7440735 |SELECT DISTINCT(S1.store_id) FROM `sale_sample` S1 WHERE S1.`order_source` in (1,2)  and not EXISTS  (   SELECT  S2.`store_id`  FROM `sale_sample` S2 WHERE S2.`order_source` in (3) and S1.`store_id` = S2.`store_id` );|
+
+---
+执行 show profile 可以看到具体的细节
+```
+show profile ALL FOR QUERY 422;
+
+```
