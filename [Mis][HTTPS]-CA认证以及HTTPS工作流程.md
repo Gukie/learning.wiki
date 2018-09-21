@@ -6,4 +6,4 @@
 
 ### CA认证以及HTTPS工作流程
 
-![](http://on-img.com/chart_image/5ba31163e4b0534c9be43d7a.png)
+![](http://oksd56xj3.bkt.clouddn.com/%E8%AF%81%E4%B9%A6%E7%9A%84%E8%AE%A4%E8%AF%81%EF%BC%8C%E4%BB%A5%E5%8F%8AHTTPS%E7%9A%84%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B.jpg)
