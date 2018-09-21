@@ -4,6 +4,6 @@
 - https://www.barretlee.com/blog/2016/04/24/detail-about-ca-and-certs/ (证书中的数字签名是什么，即Signature Algorithm)
 
 
-CA认证以及HTTPS工作流程
+### CA认证以及HTTPS工作流程
 
-![](https://www.processon.com/view/link/5ba31164e4b08faf8c5d7137)
+![](http://on-img.com/chart_image/5ba31163e4b0534c9be43d7a.png)
