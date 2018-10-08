@@ -10,11 +10,12 @@ A->B->C->D
 ```
 那么，假设A的自身scope是第一列，D的自身scope是第一行，那么D在项目avatar中的scope为他们两个的交集，如下：
 
-| -| compile |provided | runtime | test|
-| ------------- | ------------- | ------------- | ------------- |
+| | compile |provided | runtime | test|
+| ------------- |-------------|-------------|-------------|-----|
 | compile| compile|- | runtime  |-|
 | provided|provided  | -|provided  |-|
 | runtime|runtime  | -|runtime  |-|
 | test| test| -  |test  |-|
+
 
 
