@@ -23,7 +23,7 @@ A->B->C->D
 - maven是单继承的，不能继承多个
 - import scope可以在dependencyManagement中使用，然后再 dependencyManagement 外面，只引入项目需要的dependency即可
 
-```
+```xml
     <parent>
         <groupId>com.lokia.parent</groupId>
         <artifactId>lokia-parent</artifactId>
@@ -48,6 +48,6 @@ A->B->C->D
 		<artifactId>spring-boot-starter-web</artifactId>
 	</dependency>
 
-
+<dependencies>
 ```
 
