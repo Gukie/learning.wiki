@@ -7,48 +7,14 @@
 
 ### 各个maven dependency的简要说明
 
-#### 主要依赖项
+#### Basic
+如果要使用基本的spring提供的功能，只需要引入 spring-context就可以了，因为它包含了以下几个module，已经可以满足大部分的功能需求了
+- spring-core
+- spring-expression
+- spring-beans
+- spring-aop
+
 ```xml
-<!--
-    Core utilities used by other modules.
-    Define this if you use Spring Utility APIs (org.springframework.core.*/org.springframework.util.*)
--->
-<dependency>
-  <groupId>org.springframework</groupId>
-  <artifactId>spring-core</artifactId>
-  <version>${org.springframework.version}</version>
-</dependency>
-
-<!--
-    Expression Language (depends on spring-core)
-    Define this if you use Spring Expression APIs (org.springframework.expression.*)
--->
-<dependency>
-  <groupId>org.springframework</groupId>
-  <artifactId>spring-expression</artifactId>
-  <version>${org.springframework.version}</version>
-</dependency>
-
-<!-- 
-    Bean Factory and JavaBeans utilities (depends on spring-core)
-    Define this if you use Spring Bean APIs (org.springframework.beans.*) 
--->
-<dependency>
-  <groupId>org.springframework</groupId>
-  <artifactId>spring-beans</artifactId>
-  <version>${org.springframework.version}</version>
-</dependency>
-
-<!--
-    Aspect Oriented Programming (AOP) Framework (depends on spring-core, spring-beans)
-    Define this if you use Spring AOP APIs (org.springframework.aop.*)
--->
-<dependency>
-  <groupId>org.springframework</groupId>
-  <artifactId>spring-aop</artifactId>
-  <version>${org.springframework.version}</version>
-</dependency>
-
 <!--
     Application Context (depends on spring-core, spring-expression, spring-aop, spring-beans) 
     This is the central artifact for Spring's Dependency Injection Container and is generally always defined
@@ -60,7 +26,7 @@
 </dependency>
 ```
 
-#### 主要依赖项+一些扩展项
+#### 各个依赖项的简要说明
 
 
 
