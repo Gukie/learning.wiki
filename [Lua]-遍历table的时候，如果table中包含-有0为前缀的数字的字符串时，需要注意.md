@@ -27,11 +27,12 @@ end
 ```
 
 会发现，输出的是：
+```
 001 002 003
 user_id:1,type:number
 user_id:2,type:number
 user_id:3,type:number
-
+```
 
 可是我们就是想要它是一个 字符串 "001" 而非 数字"1"
 
