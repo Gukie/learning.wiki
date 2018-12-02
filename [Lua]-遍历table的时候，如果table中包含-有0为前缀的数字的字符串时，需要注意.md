@@ -1,4 +1,7 @@
+## refer
+- https://www.lua.org/pil/4.3.5.html (for的用法)
 
+## 具体坑
 
 ```lua
 local function retrieve_number_from_table(str)
@@ -44,3 +47,15 @@ for k,user_id in ipairs(user_id_list)
     ...
 end
 ```
+
+--- 
+### for的用法解释
+
+The generic for loop allows you to traverse all values returned by an iterator function. We have already seen examples of the generic for:
+
+    -- print all values of array `a'
+    for i,v in ipairs(a) do print(v) end
+For each step in that code, i gets an index, while v gets the value associated with that index. A similar example shows how we traverse all keys of a table:
+
+    -- print all keys of table `t' 这里只是输出key，而非value
+    for k in pairs(t) do print(k) end
