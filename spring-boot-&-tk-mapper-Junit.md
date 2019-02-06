@@ -70,7 +70,7 @@ public class DataSourceConfig {
 
 @ConfigurationProperties(prefix = "datasource-test")
 @Data
-public class DataSourceProperty {
+public class TestDataSourceProperty {
 
     private String driverClassName;
     private String url;
