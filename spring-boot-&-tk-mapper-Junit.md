@@ -8,7 +8,7 @@ public class ServiceTest {
     private SysEntityService sysEntityService;
 
     @Test
-    public void testIsRelation(){
+    public void testIsExists(){
         SysEntityCs sysEntityCs = new SysEntityCs();
         boolean isExist = sysEntityService.isExists(sysEntityCs);
         Assert.isTrue(isExist,"not exists");
@@ -36,7 +36,7 @@ public class ServiceConfig {
 public class MybatisTestConfig {
 
    public MybatisTestConfig(){
-        log.info("MybatisConfig loaded...");
+        log.info("MybatisTestConfig loaded...");
     }
 }
 ```
