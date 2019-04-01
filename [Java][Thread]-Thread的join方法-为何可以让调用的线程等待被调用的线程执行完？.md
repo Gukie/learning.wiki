@@ -1,3 +1,5 @@
+refer: https://juejin.im/post/5a72d4bd518825735300f37b#heading-10
+
 
 1. 因为join方法是Thread的一个 synchronized方法， 
 2. 调用它的时候需要获取被调用线程的锁，所以在获取锁的阶段，调用线程会被Blocked；
